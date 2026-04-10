@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Control — Управление компьютером из любой точки мира</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">PC Control</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features">Возможности</a>
+                <a href="#how-it-works">Как работает</a>
+                <a href="#docs">Документация</a>
+            </div>
+            <button class="btn-primary" onclick="openTelegram()">
+                <span>Открыть бота</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>Система онлайн</span>
+            </div>
+
+            <h1 class="hero-title">
+                Управляй своим<br/>
+                <span class="gradient-text">компьютером</span><br/>
+                из Telegram
+            </h1>
+
+            <p class="hero-description">
+                Полный контроль над ПК через Telegram бота. Скриншоты, запуск приложений,
+                управление файлами и многое другое — всё в одном месте.
+            </p>
+
+            <div class="hero-actions">
+                <button class="btn-hero" onclick="openTelegram()">
+                    <span>Начать использовать</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <button class="btn-secondary" onclick="scrollToFeatures()">
+                    <span>Узнать больше</span>
+                </button>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-value">12+</div>
+                    <div class="stat-label">Разделов управления</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">50+</div>
+                    <div class="stat-label">Команд и функций</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value">100%</div>
+                    <div class="stat-label">Бесплатно</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-header">
+            <h2 class="section-title">Всё, что нужно для управления ПК</h2>
+            <p class="section-description">Мощные инструменты для полного контроля</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card featured">
+                <div class="feature-icon">🎬</div>
+                <h3>Автоматизация</h3>
+                <p>Авто YouTube, поиск Google, запуск приложений одной кнопкой</p>
+                <div class="feature-badge">Популярное</div>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📸</div>
+                <h3>Скриншоты</h3>
+                <p>Мгновенные снимки экрана и фото с веб-камеры</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🖱️</div>
+                <h3>Управление мышью</h3>
+                <p>Перемещение курсора, клики, позиционирование</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Приложения</h3>
+                <p>Запуск и закрытие Steam, Discord, Chrome, Firefox</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">💻</div>
+                <h3>Терминал</h3>
+                <p>Выполнение команд и навигация по файловой системе</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚙️</div>
+                <h3>Процессы</h3>
+                <p>Мониторинг и завершение процессов</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📁</div>
+                <h3>Файлы</h3>
+                <p>Скачивание и загрузка файлов</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🖥️</div>
+                <h3>Мониторинг</h3>
+                <p>CPU, RAM, диски, температура, сеть</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔊</div>
+                <h3>Медиа</h3>
+                <p>Управление громкостью и медиа-клавишами</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="section-header">
+            <h2 class="section-title">Как это работает</h2>
+            <p class="section-description">Три простых шага до полного контроля</p>
+        </div>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">01</div>
+                <div class="step-content">
+                    <h3>Запусти бота</h3>
+                    <p>Скачай и запусти start.bat на своём компьютере</p>
+                    <div class="step-code">
+                        <code>start.bat</code>
+                    </div>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">02</div>
+                <div class="step-content">
+                    <h3>Открой Telegram</h3>
+                    <p>Найди своего бота и напиши /start</p>
+                    <div class="step-code">
+                        <code>/start</code>
+                    </div>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">03</div>
+                <div class="step-content">
+                    <h3>Управляй ПК</h3>
+                    <p>Используй кнопки меню или команды для управления</p>
+                    <div class="step-code">
+                        <code>🎬 Авто YouTube</code>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-content">
+            <h2>Готов начать?</h2>
+            <p>Получи полный контроль над своим компьютером прямо сейчас</p>
+            <button class="btn-cta" onclick="openTelegram()">
+                <span>Открыть в Telegram</span>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-icon">⚡</span>
+                    <span class="logo-text">PC Control</span>
+                </div>
+                <p>Управление компьютером из Telegram</p>
+            </div>
+
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Продукт</h4>
+                    <a href="#features">Возможности</a>
+                    <a href="#how-it-works">Как работает</a>
+                    <a href="#docs">Документация</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Ресурсы</h4>
+                    <a href="#" onclick="showDocs('readme')">README</a>
+                    <a href="#" onclick="showDocs('commands')">Команды</a>
+                    <a href="#" onclick="showDocs('guide')">Руководство</a>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Информация</h4>
+                    <p class="footer-info">PC Control Bot v5.0</p>
+                    <p class="footer-info">© 2026 Все права защищены</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
